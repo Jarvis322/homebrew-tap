@@ -1,6 +1,6 @@
 cask "sysdata" do
-  version "1.16.1"
-  sha256 "1c9e49d6277ca9c9020104719d3b0dd53f7978428bd38cafa1063cb60034d862"
+  version "1.17.0"
+  sha256 "8e9939c4e20752f27dac8606d155a665bbcf93c33abd00c7b1cfa626e9a0a2d5"
 
   url "https://github.com/Jarvis322/macos-sysdata/releases/download/v#{version}/SysDataMenu-#{version}.dmg"
   name "System Data Unpacked"
