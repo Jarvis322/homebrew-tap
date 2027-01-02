@@ -1,6 +1,6 @@
 cask "macwake" do
-  version "1.96"
-  sha256 "387800e66d9155b9c88aa6c652e3d4c44ea39b1c6bc21e3bcb51fa0c94b1122d"
+  version "1.97"
+  sha256 "30f62d20b83a24340bbbe44288a9457f3eb56c27f1e8abba39ab0360c69d7715"
 
   url "https://github.com/Jarvis322/MacWake/releases/download/v#{version}/Wake-#{version}.dmg"
   name "MacWake"
